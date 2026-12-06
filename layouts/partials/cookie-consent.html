@@ -1,0 +1,48 @@
+{{/* Lixus Products privacy and cookie preferences */}}
+<section id="cookie-consent" class="cookie-consent" dir="rtl" aria-label="إعدادات ملفات تعريف الارتباط" hidden>
+  <div class="cookie-consent__card" role="dialog" aria-modal="false" aria-labelledby="cookie-title" aria-describedby="cookie-description">
+    <div class="cookie-consent__top">
+      <span class="cookie-consent__icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64" role="img" focusable="false">
+          <path d="M35 5c-1 6 4 11 10 10-1 6 4 10 10 9 5 17-5 33-21 35C17 62 4 48 6 31 8 15 20 5 35 5Z" fill="currentColor"/>
+          <circle cx="23" cy="24" r="3.4" fill="#061178"/><circle cx="39" cy="34" r="3" fill="#061178"/><circle cx="25" cy="43" r="2.6" fill="#061178"/>
+          <path d="M35 5c-1 6 4 11 10 10-1 6 4 10 10 9" fill="none" stroke="#ffc800" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <div class="cookie-consent__heading">
+        <span class="cookie-consent__eyebrow">LIXUS PRODUCTS · الخصوصية</span>
+        <h2 id="cookie-title">اختياراتك تهمّنا</h2>
+        <p id="cookie-description">نستخدم ملفات تعريف الارتباط الضرورية لتشغيل المتجر. يمكنك تحديد ما إذا كنت تسمح بفئات اختيارية.</p>
+      </div>
+      <button type="button" class="cookie-consent__close" data-cookie-close aria-label="إغلاق الإشعار">×</button>
+    </div>
+    <div class="cookie-consent__details" id="cookie-details" hidden>
+      <div class="cookie-consent__choice">
+        <div><strong>ضرورية</strong><small>مطلوبة لتشغيل الوظائف الأساسية وحفظ اختيارك.</small></div>
+        <span class="cookie-consent__required">دائماً مفعّلة</span>
+      </div>
+      <label class="cookie-consent__choice" for="cookie-analytics">
+        <span><strong>التحليلات</strong><small>تساعدنا على فهم استخدام المتجر وتحسينه.</small></span>
+        <input id="cookie-analytics" type="checkbox" value="analytics">
+      </label>
+      <label class="cookie-consent__choice" for="cookie-marketing">
+        <span><strong>التسويق</strong><small>تُستخدم لتخصيص الحملات وقياس فعاليتها عند تفعيل أدواتها.</small></span>
+        <input id="cookie-marketing" type="checkbox" value="marketing">
+      </label>
+      <p class="cookie-consent__note">يمكنك تغيير اختيارك لاحقاً من زر إعدادات ملفات الارتباط أسفل الصفحة.</p>
+    </div>
+    <div class="cookie-consent__actions">
+      <button type="button" class="cookie-btn cookie-btn--primary" data-cookie-accept>قبول الكل</button>
+      <button type="button" class="cookie-btn cookie-btn--quiet" data-cookie-reject>رفض الاختيارية</button>
+      <button type="button" class="cookie-btn cookie-btn--outline" data-cookie-customize>تخصيص</button>
+      <button type="button" class="cookie-btn cookie-btn--primary" data-cookie-save hidden>حفظ اختياراتي</button>
+    </div>
+    <div class="cookie-consent__foot">
+      <span>نحترم خصوصيتك</span><a href="/privacy/" aria-label="قراءة سياسة الخصوصية">سياسة الخصوصية</a>
+    </div>
+  </div>
+</section>
+<button type="button" id="cookie-settings-trigger" class="cookie-settings-trigger" aria-label="إعدادات ملفات تعريف الارتباط" title="إعدادات ملفات تعريف الارتباط" hidden>
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M35 5c-1 6 4 11 10 10-1 6 4 10 10 9 5 17-5 33-21 35C17 62 4 48 6 31 8 15 20 5 35 5Z" fill="currentColor"/><circle cx="23" cy="24" r="3.4" fill="#061178"/><circle cx="39" cy="34" r="3" fill="#061178"/><circle cx="25" cy="43" r="2.6" fill="#061178"/></svg>
+</button>
+<script src="/js/cookie-consent.js" defer></script>

@@ -3,17 +3,40 @@ languageCode = "ar-MA"
 defaultContentLanguage = "ar"
 title = "Lixus Products | كلشي يلبس لمليح"
 enableRobotsTXT = true
-enableGitInfo = false
 canonifyURLs = false
 [pagination]
   pagerSize = 12
-[params]
-  description = "متجر Lixus Products للملابس العصرية للرجال والنساء والأطفال في المغرب. أناقة وجودة وأثمنة مناسبة."
-  brandName = "Lixus Products"
-  whatsapp = "+212668543004"
-  facebook = "https://www.facebook.com/LixusP"
-[markup.goldmark.renderer]
-  unsafe = false
 [sitemap]
   changefreq = "weekly"
   priority = 0.7
+[params]
+  description = "Lixus Products متجر الملابس العصرية للرجال والنساء والأطفال في المغرب. اكتشف تشكيلتنا وتواصل معنا للطلب والاستفسار."
+  brandName = "Lixus Products"
+  slogan = "كلشي يلبس لمليح"
+  whatsapp = "+212668543004"
+  facebook = "https://www.facebook.com/LixusP"
+  facebookCatalog = "https://www.facebook.com/media/set/?vanity=LixusP&set=a.423074863305271"
+  author = "Lixus Products"
+[menu]
+  [[menu.main]]
+    name = "الرئيسية"
+    pageRef = "/"
+    weight = 1
+  [[menu.main]]
+    name = "الأقسام"
+    pageRef = "categories"
+    weight = 2
+  [[menu.main]]
+    name = "تشكيلة الملابس"
+    pageRef = "catalog"
+    weight = 3
+  [[menu.main]]
+    name = "من نحن"
+    pageRef = "about"
+    weight = 4
+  [[menu.main]]
+    name = "تواصل معنا"
+    pageRef = "contact"
+    weight = 5
+[markup.goldmark.renderer]
+  unsafe = false

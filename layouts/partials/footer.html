@@ -1,0 +1,11 @@
+<footer class="bg-[#030945] text-white mt-12">
+  <div class="max-w-7xl mx-auto px-4 py-9 grid gap-6 sm:grid-cols-2 items-center">
+    <div><p class="font-black text-lg">LIXUS PRODUCTS</p><p class="text-[#FFC800] text-sm mt-1">{{ site.Params.slogan }}</p><p class="text-slate-300 text-sm mt-3">{{ site.Params.description }}</p></div>
+    <div class="sm:text-left flex flex-wrap sm:justify-end gap-4 text-sm">
+      <a class="hover:text-[#FFC800]" href="{{ "privacy/" | relURL }}">سياسة الخصوصية</a>
+      <a class="hover:text-[#FFC800]" href="{{ "contact/" | relURL }}">تواصل معنا</a>
+      <a class="hover:text-[#FFC800]" href="{{ site.Params.facebook }}" target="_blank" rel="noopener noreferrer">فيسبوك</a>
+    </div>
+  </div>
+  <p class="text-center text-xs text-slate-400 border-t border-white/10 py-4">© {{ now.Year }} Lixus Products. جميع الحقوق محفوظة.</p>
+</footer>

@@ -1,0 +1,6 @@
+<nav class="mobile-tabbar" aria-label="التنقل السريع">
+  {{ $links := slice (dict "url" "/" "icon" "fa-house" "label" "الرئيسية") (dict "url" "/categories/" "icon" "fa-layer-group" "label" "الأقسام") (dict "url" "/catalog/" "icon" "fa-shirt" "label" "المنتجات") (dict "url" "/about/" "icon" "fa-circle-info" "label" "من نحن") (dict "url" "/contact/" "icon" "fa-phone" "label" "اتصل بنا") }}
+  {{ range $links }}
+    <a href="{{ .url | relURL }}"{{ if eq $.RelPermalink (.url | relURL) }} aria-current="page"{{ end }}><i class="fas {{ .icon }}" aria-hidden="true"></i><span>{{ .label }}</span></a>
+  {{ end }}
+</nav>

@@ -150,7 +150,7 @@
         }
 
         // فلترة المنتجات حسب القسم
-        function filterProducts(category) {
+        function filterProducts(category, shouldScroll = false) {
             currentFilter = category;
             
             // تحديث مظهر الأزرار
@@ -171,9 +171,9 @@
 
             renderProducts(filtered);
 
-            // التمرير السلس إلى قسم المنتجات عند الضغط من بطاقات الأقسام
-            if (event && event.currentTarget && !event.currentTarget.classList.contains('filter-btn')) {
-                document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+            // التمرير إلى المنتجات عند اختيار قسم من بطاقة أو رابط مباشر
+            if (shouldScroll) {
+                document.getElementById('catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
             }
         }
 
@@ -317,4 +317,16 @@
         window.addEventListener('DOMContentLoaded', () => {
             renderProducts(products);
             updateCartUI();
+
+            // دعم روابط الأقسام القادمة من صفحة الأقسام أو من روابط خارجية
+            const requestedCategory = new URLSearchParams(window.location.search).get('category');
+            const validCategories = ['all', 'men', 'women', 'boys', 'girls'];
+            if (validCategories.includes(requestedCategory)) {
+                filterProducts(requestedCategory);
+                if (requestedCategory !== 'all') {
+                    requestAnimationFrame(() => {
+                        document.getElementById('catalog')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    });
+                }
+            }
         });

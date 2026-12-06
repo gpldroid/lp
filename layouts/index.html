@@ -155,10 +155,10 @@
         <!-- القائمة المنسدلة للهواتف -->
         <div id="mobile-menu" class="hidden md:hidden bg-brand-navyDark border-t border-blue-900 px-4 pt-3 pb-5 space-y-2">
             <a href="#home" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg bg-brand-navy text-brand-gold font-bold">الرئيسية</a>
-            <a href="#categories" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-brand-navy text-white font-semibold">الأقسام (كبار وصغار)</a>
-            <a href="#catalog" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-brand-navy text-white font-semibold">تشكيلة الملابس</a>
-            <a href="#about" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-brand-navy text-white font-semibold">لماذا Lixus Products؟</a>
-            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-brand-navy text-white font-semibold">تواصل معنا</a>
+            <a href="/#categories" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-brand-navy text-white font-semibold">الأقسام (كبار وصغار)</a>
+            <a href="/#catalog" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-brand-navy text-white font-semibold">تشكيلة الملابس</a>
+            <a href="/#about" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-brand-navy text-white font-semibold">لماذا Lixus Products؟</a>
+            <a href="/#contact" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-brand-navy text-white font-semibold">تواصل معنا</a>
         </div>
     </header>
 
@@ -195,7 +195,7 @@
 
                         <!-- أزرار الدعوة لاتخاذ إجراء (CTA) -->
                         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                            <a href="#catalog" class="w-full sm:w-auto bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-black text-base px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <a href="/#catalog" class="w-full sm:w-auto bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-black text-base px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
                                 <i class="fas fa-tshirt"></i>
                                 <span>تصفح تشكيلة الملابس</span>
                             </a>
@@ -263,7 +263,7 @@
 
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
                     <!-- فئة الرجال -->
-                    <button onclick="filterProducts('men')" class="group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border-2 border-transparent hover:border-brand-gold text-right cursor-pointer h-52 sm:h-64">
+                    <button onclick="filterProducts('men', true)" class="group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border-2 border-transparent hover:border-brand-gold text-right cursor-pointer h-52 sm:h-64">
                         <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=600&q=80" alt="قسم ملابس الرجال" onerror="this.src='https://placehold.co/500x400/061178/FFFFFF?text=ملابس+الرجال'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-brand-navyDark via-brand-navy/40 to-transparent flex flex-col justify-end p-5">
                             <span class="text-brand-gold text-xs font-bold mb-1">كبار - ذكور</span>
@@ -273,7 +273,7 @@
                     </button>
 
                     <!-- فئة النساء -->
-                    <button onclick="filterProducts('women')" class="group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border-2 border-transparent hover:border-brand-gold text-right cursor-pointer h-52 sm:h-64">
+                    <button onclick="filterProducts('women', true)" class="group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border-2 border-transparent hover:border-brand-gold text-right cursor-pointer h-52 sm:h-64">
                         <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80" alt="قسم ملابس النساء" onerror="this.src='https://placehold.co/500x400/061178/FFFFFF?text=ملابس+النساء'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-brand-navyDark via-brand-navy/40 to-transparent flex flex-col justify-end p-5">
                             <span class="text-brand-gold text-xs font-bold mb-1">كبار - إناث</span>
@@ -283,7 +283,7 @@
                     </button>
 
                     <!-- فئة أطفال ذكور -->
-                    <button onclick="filterProducts('boys')" class="group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border-2 border-transparent hover:border-brand-gold text-right cursor-pointer h-52 sm:h-64">
+                    <button onclick="filterProducts('boys', true)" class="group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border-2 border-transparent hover:border-brand-gold text-right cursor-pointer h-52 sm:h-64">
                         <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=600&q=80" alt="قسم ملابس أطفال ذكور" onerror="this.src='https://placehold.co/500x400/061178/FFFFFF?text=أطفال+ذكور'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-brand-navyDark via-brand-navy/40 to-transparent flex flex-col justify-end p-5">
                             <span class="text-brand-gold text-xs font-bold mb-1">صغار السن - ذكور</span>
@@ -293,7 +293,7 @@
                     </button>
 
                     <!-- فئة أطفال إناث -->
-                    <button onclick="filterProducts('girls')" class="group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border-2 border-transparent hover:border-brand-gold text-right cursor-pointer h-52 sm:h-64">
+                    <button onclick="filterProducts('girls', true)" class="group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border-2 border-transparent hover:border-brand-gold text-right cursor-pointer h-52 sm:h-64">
                         <img src="https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=600&q=80" alt="قسم ملابس أطفال إناث" onerror="this.src='https://placehold.co/500x400/061178/FFFFFF?text=أطفال+إناث'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-brand-navyDark via-brand-navy/40 to-transparent flex flex-col justify-end p-5">
                             <span class="text-brand-gold text-xs font-bold mb-1">صغار السن - إناث</span>
@@ -431,10 +431,10 @@
                 <div>
                     <h4 class="text-lg font-bold text-brand-gold mb-4">أقسام المتجر</h4>
                     <ul class="space-y-2.5 text-sm text-blue-100">
-                        <li><a href="#catalog" onclick="filterProducts('men')" class="hover:text-brand-gold transition">ملابس رجالية (كبار)</a></li>
-                        <li><a href="#catalog" onclick="filterProducts('women')" class="hover:text-brand-gold transition">ملابس نسائية (كبار)</a></li>
-                        <li><a href="#catalog" onclick="filterProducts('boys')" class="hover:text-brand-gold transition">ملابس أطفال (ذكور)</a></li>
-                        <li><a href="#catalog" onclick="filterProducts('girls')" class="hover:text-brand-gold transition">ملابس أطفال (إناث)</a></li>
+                        <li><a href="/?category=men#catalog" class="hover:text-brand-gold transition">ملابس رجالية (كبار)</a></li>
+                        <li><a href="/?category=women#catalog" class="hover:text-brand-gold transition">ملابس نسائية (كبار)</a></li>
+                        <li><a href="/?category=boys#catalog" class="hover:text-brand-gold transition">ملابس أطفال (ذكور)</a></li>
+                        <li><a href="/?category=girls#catalog" class="hover:text-brand-gold transition">ملابس أطفال (إناث)</a></li>
                     </ul>
                 </div>
 

@@ -2,3 +2,11 @@ html{scroll-behavior:smooth}body{font-family:"Cairo",sans-serif}.mobile-tabbar{p
 .prose h2{font-size:1.5rem;font-weight:800;color:#061178;margin:1.8rem 0 .75rem}.prose h3{font-size:1.2rem;font-weight:800;color:#061178;margin:1.4rem 0 .5rem}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-right:1.5rem;margin:1rem 0}.prose li{margin:.35rem 0}.prose a{color:#061178;text-decoration:underline;text-underline-offset:3px}.prose strong{color:#030945}
 
 .skip-link{position:absolute;top:-100px;right:1rem;z-index:100;background:#ffc800;color:#030945;padding:.75rem 1rem;font-weight:800}.skip-link:focus{top:1rem}
+
+/* WhatsApp contact CTA: clear of the mobile tab bar and safe-area insets */
+.whatsapp-float{position:fixed;z-index:46;left:clamp(16px,3vw,28px);bottom:24px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 20px;border:2px solid rgba(255,255,255,.9);border-radius:999px;background:#16a34a;color:#fff;font-size:15px;font-weight:800;line-height:1;text-decoration:none;box-shadow:0 8px 26px rgba(3,9,69,.28);transition:background-color .2s ease,transform .2s ease,box-shadow .2s ease}
+.whatsapp-float:hover{background:#15803d;transform:translateY(-3px);box-shadow:0 12px 30px rgba(3,9,69,.34)}
+.whatsapp-float:focus-visible{outline:3px solid #ffc800;outline-offset:4px}
+.whatsapp-float i{font-size:24px}
+@media(max-width:767px){.whatsapp-float{left:14px;bottom:calc(84px + env(safe-area-inset-bottom));min-height:50px;padding:0 16px;font-size:14px;box-shadow:0 6px 20px rgba(3,9,69,.3)}}
+@media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}.whatsapp-float:hover{transform:none}}

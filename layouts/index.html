@@ -12,14 +12,15 @@
     <meta name="keywords" content="Lixus Products, كلشي يلبس لمليح, ملابس رجالية, ملابس نسائية, ملابس أطفال, متجر ملابس المغرب, موضة, تسوق أونلاين, LixusP">
     <meta name="author" content="Lixus Products">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.facebook.com/LixusP">
+    <link rel="canonical" href="https://larache.xyz/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
     <!-- Open Graph / Facebook SEO -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Lixus Products">
     <meta property="og:title" content="Lixus Products | كلشي يلبس لمليح - ملابس لجميع أفراد العائلة">
     <meta property="og:description" content="اكتشف أحدث تشكيلات الملابس للكبار والصغار (إناث وذكور) بجودة ممتازة وأثمنة جد مناسبة. اطلب الآن عبر الواتساب!">
-    <meta property="og:url" content="https://www.facebook.com/LixusP">
+    <meta property="og:url" content="https://larache.xyz/">
     <meta property="og:locale" content="ar_MA">
 
     <!-- Twitter Card SEO -->
@@ -36,7 +37,7 @@
       "slogan": "كلشي يلبس لمليح",
       "description": "متجر متخصص في بيع الملابس العصرية عالية الجودة للكبار والصغار، إناث وذكور.",
       "telephone": "+212668543004",
-      "url": "https://www.facebook.com/LixusP",
+      "url": "https://larache.xyz/",
       "sameAs": [
         "https://www.facebook.com/LixusP",
         "https://www.facebook.com/media/set/?vanity=LixusP&set=a.423074863305271"
@@ -113,7 +114,7 @@
             <div class="flex justify-between items-center h-20">
                 
                 <!-- الشعار (SVG مخصص مطابق تماماً لهوية Lixus Products) -->
-                <a href="#" class="flex items-center gap-3 group focus:outline-none" aria-label="الصفحة الرئيسية Lixus Products">
+                <a href="/" class="flex items-center gap-3 group focus:outline-none" aria-label="الصفحة الرئيسية Lixus Products">
                     <div class="w-14 h-14 rounded-full bg-brand-navy border-2 border-brand-gold flex items-center justify-center shadow-md group-hover:scale-105 transition-transform overflow-hidden shrink-0">
                         <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
                             <circle cx="60" cy="60" r="56" fill="#061178" stroke="#FFC800" stroke-width="4"/>
@@ -138,10 +139,10 @@
                 <!-- روابط التنقل للحاسوب -->
                 <nav class="hidden md:flex items-center space-x-8 space-x-reverse font-bold text-sm lg:text-base" aria-label="التنقل الرئيسي">
                     <a href="#home" class="text-brand-gold border-b-2 border-brand-gold pb-1">الرئيسية</a>
-                    <a href="#categories" class="hover:text-brand-gold transition">الأقسام</a>
-                    <a href="#catalog" class="hover:text-brand-gold transition">تشكيلة الملابس</a>
-                    <a href="#about" class="hover:text-brand-gold transition">لماذا نحن؟</a>
-                    <a href="#contact" class="hover:text-brand-gold transition">تواصل معنا</a>
+                    <a href="/categories/" class="hover:text-brand-gold transition">الأقسام</a>
+                    <a href="/catalog/" class="hover:text-brand-gold transition">تشكيلة الملابس</a>
+                    <a href="/about/" class="hover:text-brand-gold transition">لماذا نحن؟</a>
+                    <a href="/contact/" class="hover:text-brand-gold transition">تواصل معنا</a>
                 </nav>
 
                 <!-- أزرار الإجراءات (السلة + القائمة للهاتف) -->
@@ -873,5 +874,10 @@
             updateCartUI();
         });
     </script>
+
+<style>
+.mobile-tabbar{position:fixed;z-index:45;bottom:0;left:0;right:0;display:none;background:#030945;border-top:1px solid #26348c;padding:8px max(12px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom));grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.mobile-tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#fff;font-size:10px;font-weight:700;text-decoration:none;padding:5px 2px}.mobile-tabbar a:focus-visible{outline:2px solid #FFC800;outline-offset:2px}.mobile-tabbar i{font-size:17px;color:#FFC800}@media(max-width:767px){.mobile-tabbar{display:grid}body{padding-bottom:72px}}
+</style>
+<nav class="mobile-tabbar" aria-label="التنقل السريع"><a href="/" aria-label="الرئيسية"><i class="fas fa-house"></i><span>الرئيسية</span></a><a href="/categories/"><i class="fas fa-layer-group"></i><span>الأقسام</span></a><a href="/catalog/"><i class="fas fa-shirt"></i><span>المنتجات</span></a><a href="/about/"><i class="fas fa-circle-info"></i><span>من نحن</span></a><a href="/contact/"><i class="fas fa-phone"></i><span>اتصل بنا</span></a></nav>
 </body>
 </html>

@@ -1,7 +1,7 @@
 name: Deploy Hugo site to GitHub Pages
 on:
   push:
-    branches: [main, hugo-migration]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,15 +17,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          submodules: recursive
           fetch-depth: 0
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: 'latest'
           extended: true
-      - name: Build
-        run: hugo --minify
+      - name: Build site
+        run: hugo --gc --minify
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

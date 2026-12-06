@@ -1,0 +1,25 @@
+<div class="bg-[#030945] text-white text-xs sm:text-sm py-2 px-4">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+    <p class="font-semibold">مرحباً بكم في <strong class="text-[#FFC800]">Lixus Products</strong> — {{ site.Params.slogan }}</p>
+    <div class="flex items-center gap-4">
+      <a href="https://wa.me/{{ site.Params.whatsapp | replaceRE "^\\+" "" }}" target="_blank" rel="noopener noreferrer" dir="ltr" class="hover:text-[#FFC800]"><i class="fab fa-whatsapp text-green-400" aria-hidden="true"></i> +212 668-543004</a>
+      <a href="{{ site.Params.facebook }}" target="_blank" rel="noopener noreferrer" aria-label="صفحة Lixus Products على فيسبوك" class="hover:text-[#FFC800]"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</div>
+<header class="sticky top-0 z-40 bg-[#061178] text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center min-h-20 py-3 gap-3">
+      <a href="{{ "/" | relURL }}" class="flex items-center gap-3" aria-label="Lixus Products - الصفحة الرئيسية">
+        <img src="{{ "favicon.svg" | relURL }}" width="56" height="56" alt="" class="w-14 h-14 rounded-full border-2 border-[#FFC800]">
+        <span><strong class="block text-lg sm:text-2xl font-black leading-none">LIXUS PRODUCTS</strong><span class="block text-xs sm:text-sm font-bold text-[#FFC800] mt-1">{{ site.Params.slogan }}</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 font-bold text-sm" aria-label="التنقل الرئيسي">
+        {{ range site.Menus.main }}
+          <a href="{{ .URL | relURL }}" class="hover:text-[#FFC800] transition{{ if $.IsHome }}{{ if eq .URL "/" }} text-[#FFC800]{{ end }}{{ else if eq $.RelPermalink (.URL | relURL) }} text-[#FFC800]{{ end }}"{{ if eq $.RelPermalink (.URL | relURL) }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{ end }}
+      </nav>
+      <a href="https://wa.me/{{ site.Params.whatsapp | replaceRE "^\\+" "" }}" target="_blank" rel="noopener noreferrer" class="bg-[#FFC800] hover:bg-yellow-400 text-[#061178] font-extrabold px-3 sm:px-4 py-2 rounded-lg whitespace-nowrap">اطلب الآن</a>
+    </div>
+  </div>
+</header>

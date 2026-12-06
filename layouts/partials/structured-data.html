@@ -1,13 +1,11 @@
 {{- $org := dict
   "@context" "https://schema.org"
-  "@type" "ClothingStore"
+  "@type" "Organization"
   "name" site.Params.brandName
-  "slogan" site.Params.slogan
   "description" site.Params.description
   "url" site.BaseURL
   "telephone" site.Params.whatsapp
-  "priceRange" "$$"
-  "sameAs" (slice site.Params.facebook site.Params.facebookCatalog)
+  "sameAs" (slice site.Params.facebook)
 -}}
 <script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
 <script type="application/ld+json">{{ (dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" site.BaseURL "inLanguage" site.Language.LanguageCode) | jsonify | safeJS }}</script>

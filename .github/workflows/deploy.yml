@@ -1,7 +1,7 @@
 name: Deploy Hugo site to GitHub Pages
 on:
   push:
-    branches: [hugo-migration]
+    branches: [main, hugo-migration]
   workflow_dispatch:
 permissions:
   contents: read

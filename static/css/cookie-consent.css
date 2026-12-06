@@ -1,0 +1,38 @@
+
+/* Cookie consent — premium 3D glass panel in Lixus royal blue and gold */
+.cookie-consent{position:fixed;z-index:90;inset:auto 22px 22px auto;width:min(460px,calc(100vw - 28px));font-family:"Cairo",sans-serif;color:#172033}
+.cookie-consent[hidden],.cookie-settings-trigger[hidden]{display:none!important}
+.cookie-consent__card{position:relative;overflow:hidden;padding:22px;border:1px solid rgba(255,200,0,.58);border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(244,247,255,.97));box-shadow:0 28px 75px rgba(3,9,69,.28),0 8px 0 rgba(6,17,120,.12),inset 0 1px 0 #fff;backdrop-filter:blur(18px);animation:cookie-rise .55s cubic-bezier(.2,.8,.2,1) both}
+.cookie-consent__card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#ffc800,#061178,#ffc800)}
+.cookie-consent__top{display:flex;align-items:flex-start;gap:14px;padding-inline-end:25px}
+.cookie-consent__icon{display:grid;place-items:center;flex:0 0 58px;width:58px;height:58px;border-radius:18px;color:#ffc800;background:linear-gradient(145deg,#0b1b89,#030945);box-shadow:0 8px 0 rgba(3,9,69,.18),0 14px 24px rgba(6,17,120,.2),inset 0 1px 0 rgba(255,255,255,.25);transform:rotate(-7deg)}
+.cookie-consent__icon svg{width:36px;height:36px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.18))}
+.cookie-consent__eyebrow{display:block;margin-bottom:3px;color:#8b6b00;font-size:10px;font-weight:900;letter-spacing:.12em}
+.cookie-consent__heading h2{margin:0;color:#061178;font-size:20px;font-weight:900;line-height:1.5}
+.cookie-consent__heading p{margin:5px 0 0;color:#536078;font-size:12px;line-height:1.9}
+.cookie-consent__close{position:absolute;top:13px;left:14px;width:30px;height:30px;border:1px solid #e1e6f0;border-radius:10px;background:#fff;color:#64708a;font-size:22px;line-height:1;cursor:pointer;transition:transform .2s,color .2s,border-color .2s}
+.cookie-consent__close:hover{transform:rotate(90deg);color:#061178;border-color:#ffc800}
+.cookie-consent__details{display:grid;gap:8px;margin-top:17px}
+.cookie-consent__choice{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid #e6eaf3;border-radius:13px;background:#fff}
+.cookie-consent__choice strong{display:block;color:#061178;font-size:12px;font-weight:900}
+.cookie-consent__choice small{display:block;margin-top:2px;color:#68748a;font-size:10px;line-height:1.6}
+.cookie-consent__required{flex-shrink:0;padding:5px 8px;border-radius:8px;background:#fff5cf;color:#725600;font-size:10px;font-weight:800}
+.cookie-consent__choice input{width:19px;height:19px;accent-color:#061178;cursor:pointer}
+.cookie-consent__note{margin:0;color:#778198;font-size:10px;line-height:1.7}
+.cookie-consent__actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}
+.cookie-btn{min-height:42px;padding:9px 12px;border:1px solid transparent;border-radius:12px;font-family:inherit;font-size:11px;font-weight:900;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.cookie-btn:hover{transform:translateY(-2px)}
+.cookie-btn:active{transform:translateY(1px)}
+.cookie-btn--primary{background:linear-gradient(135deg,#10258e,#030945);color:#fff;box-shadow:0 5px 0 #020630,0 9px 17px rgba(6,17,120,.18)}
+.cookie-btn--primary:hover{box-shadow:0 7px 0 #020630,0 13px 22px rgba(6,17,120,.23)}
+.cookie-btn--quiet{border-color:#dce2ee;background:#fff;color:#34415a;box-shadow:0 4px 0 #e7ebf2}
+.cookie-btn--outline{border-color:rgba(255,200,0,.75);background:#fffaf0;color:#705600;box-shadow:0 4px 0 rgba(255,200,0,.25)}
+.cookie-consent__foot{display:flex;justify-content:space-between;align-items:center;margin-top:13px;padding-top:11px;border-top:1px solid #e8ecf4;color:#8992a5;font-size:10px}
+.cookie-consent__foot a{color:#061178;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.cookie-settings-trigger{position:fixed;z-index:89;right:18px;bottom:18px;display:grid;place-items:center;width:52px;height:52px;border:1px solid rgba(255,200,0,.8);border-radius:17px;background:linear-gradient(145deg,#10258e,#030945);color:#ffc800;box-shadow:0 8px 0 rgba(3,9,69,.2),0 14px 28px rgba(3,9,69,.25),inset 0 1px 0 rgba(255,255,255,.25);cursor:pointer;transition:transform .25s,box-shadow .25s}
+.cookie-settings-trigger:hover{transform:translateY(-4px) rotate(-5deg);box-shadow:0 11px 0 rgba(3,9,69,.16),0 19px 34px rgba(3,9,69,.28)}
+.cookie-settings-trigger svg{width:27px;height:27px}
+.cookie-consent button:focus-visible,.cookie-settings-trigger:focus-visible,.cookie-consent a:focus-visible,.cookie-consent input:focus-visible{outline:3px solid #d9a900;outline-offset:3px}
+@keyframes cookie-rise{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:767px){.cookie-consent{right:10px;bottom:calc(84px + env(safe-area-inset-bottom));width:calc(100vw - 20px)}.cookie-consent__card{padding:17px;border-radius:20px}.cookie-consent__icon{flex-basis:49px;width:49px;height:49px;border-radius:15px}.cookie-consent__icon svg{width:31px;height:31px}.cookie-consent__heading h2{font-size:17px}.cookie-consent__heading p{font-size:11px}.cookie-consent__actions{gap:7px}.cookie-btn{min-height:40px;font-size:10px}.cookie-settings-trigger{right:12px;bottom:calc(84px + env(safe-area-inset-bottom));width:46px;height:46px;border-radius:15px}}
+@media(prefers-reduced-motion:reduce){.cookie-consent__card{animation:none}.cookie-consent button,.cookie-settings-trigger{transition:none}.cookie-settings-trigger:hover,.cookie-btn:hover{transform:none}}
